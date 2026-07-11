@@ -2,6 +2,15 @@
 
 A minimal FastAPI backend with two JSON endpoints.
 
+## Project structure
+
+```
+json-api-demo/
+├── main.py              # FastAPI app with /hello and /time
+├── requirements.txt     # Python dependencies
+└── README.md            # This file
+```
+
 ## Endpoints
 
 | Method | Path | Returns |
